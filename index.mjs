@@ -1,1 +1,1 @@
-// check that leaf and merkle work
+// check that everything works

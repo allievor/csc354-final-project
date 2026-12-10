@@ -1,3 +1,4 @@
+// implement Merkle tree
 
 function buildTree(leaves) {
     // hashes the leaves up to the root
