@@ -1,5 +1,5 @@
 // make the researcher's commitment
 
-function makeLeaf(date, id, random) {
+function createCommitment(date, id, claim, random) {
     // h(date, ID, random number)
 }
